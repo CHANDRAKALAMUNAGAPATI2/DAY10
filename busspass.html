@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BUSS PASS APPLICATION</title>
+</head>
+
+<body>
+    <center>
+        <h3>ANDHRA PRADESH STATE BOARD TRANSPORT CORPORATION</h3>
+        <h4>GENERAL BUS PASS APPLICATION</h4>
+    </center>
+    <form action="submit.html" method="get">
+        <fieldset>
+            <legend>Application Details</legend>
+            <br>
+            <label for="name">Name :</label>
+            <input type="text" id="name" autofocus autocomplete="off" required placeholder="Enter your Name"
+                minlength="3"><br><br>
+            <label for="fathername" name="fathername">father's/Guardian's Name:</label>
+            <input type="text" placeholder="Enter your father name" id="fathername"><br><br>
+            <label for="dob">date of Birth:</label>
+            <input type="date"><br><br>
+            <label for="gender">Gender :</label>
+            <input type="radio" name="gender">female
+            <input type="radio" name="gender">male <br><br>
+            <label for="age">age As on:</label>
+            <input type="text" size="5">year(s)
+            <input type="text" size="5">Month(s)
+            <input type="text" size="5">Day(s)<br><br>
+            <label for="aadhar">Aadhaar No:</label>
+            <input type="text" required placeholder="Enter Aadhar number" id="aadhar" maxlength="12"><br><br>
+            <label for="whatsapp">WhatsApp No:</label>
+            <input type="text" required placeholder="7765212345" id="whatsapp" minlength="10" maxlength="10"
+                pattern="[6789][0-9]+"><br><br>
+            <label for="email">E-mail id:</label>
+            <input type="email" required placeholder="abc@gmail.com" pattern="[a-z]+@gmail.com"
+                title="follow the pattern abc@gmail.com" id="email"><br><br>
+            <label for="photo">Photo</label>
+            <input type="file" id="photo">
+        </fieldset><br><br>
+        <fieldset>
+            <legend>Residential address Details</legend><br>
+
+            <label for="address">Applicant's Address</label>
+            <textarea name="address" id="address" rows="5" cols="17" required></textarea><br><br>
+            <label for="">District:</label>
+
+            <select>
+                <option value="KADAPA">KADAPA</option>
+                <option value="NELLORE">NELLORE</option>
+                <option value="CHITTOOR">CHITTOOR</option>
+                <option value="TIRUPATI">TIRUPATI</option>
+            </select> <br><br>
+
+            <label>Mandal:</label>
+            <select>
+                <option value="ANATHARAJU PALEM">ANATHARAJU PALEM</option>
+                <option value="BADVEL" selected>BADVEL</option>
+                <option value="PEDDIRAJU PALLI">PEDDIRAJU PALLI</option>
+                <option value="RAJUPALEM">RAJUPALEM</option>
+            </select><br><br>
+
+            <label>Village:</label>
+            <select>
+                <option value="ANATHARAJU PALEM">ANATHARAJU PALEM</option>
+                <option value="BADVEL" selected>BADVEL</option>
+                <option value="PEDDIRAJU PALLI">PEDDIRAJU PALLI</option>
+                <option value="RAJUPALEM">RAJUPALEM</option>
+            </select><br><br>
+            <label for="pincode">Pincode:</label>
+            <input type="text" id="pincode">
+        </fieldset><br><br>
+        <fieldset>
+            <legend>Pass Type Details</legend>
+            <br>
+            <label>City:</label>
+            <select>
+                <option value="BADVEL">BADVEL</option>
+                <option value="ANATHARAJU PALEM">ANATHARAJU PALEM</option>
+                <option value="PEDDIRAJU PALLI">PEDDIRAJU PALLI</option>
+                <option value="RAJUPALEM">RAJUPALEM</option>
+            </select><br><br>
+
+            <label>Pass Type:</label>
+            <select>
+                <option disabled selected>--select--</option>
+                <option>STUDENT PASS</option>
+                <option>MONTHLY PASS</option>
+                <option>GENERAL PASS</option>
+                <option>QUARTRLY PASS</option>
+
+            </select>
+
+        </fieldset><br><br>
+        <fieldset>
+            <legend>Mode of Payment&Pass Collection</legend>
+            <br>
+            <label>Payment Mode:</label>
+            <select>
+                <option value="Select Payment Mode" disabled selected>Select Payment Mode</option>
+                <option>CASH</option>
+                <option>DEBIT CARD</option>
+                <option>CREDIT CARD</option>
+            </select><br><br>
+            <label>Pass Delivery Mode:</label>
+            <select>
+                <option value="Select Pass delivery Mode" disabled selected>Select Pass delivery Mode</option>
+                <option>OFFLINE COLLECTION</option>
+                <option>HOME DELIVERY</option>
+                <option>E-MAIL DELIVERY</option>
+            </select><br><br>
+            <label for="">Center at which you want to collect Pass:</label>
+            <select>
+                <option value="--select--" disabled selected>--select--</option>
+                <option>MAIN BUS DEPOT</option>
+                <option>RTC BUSSTAND</option>
+                <option>LB NAGAR BUS DEPOT</option>
+            </select><br>
+        </fieldset><br><br><br>
+        <center>
+            <label for="capcha">CAPCHA :</label>
+            <input type="text" value="C8@nD8+" readonly id="capcha" size="5"><br><br>
+            <input type="text"><br><br>
+            <input type="submit">
+        </center>
+        </fieldset>
+
+
+    </form>
+
+</body>
+
+</html>
